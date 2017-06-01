@@ -1,0 +1,1 @@
+__This wiki is only for Windows specific help, for full documentation, see [here](https://github.com/alexa-pi/AlexaPi/wiki)__
