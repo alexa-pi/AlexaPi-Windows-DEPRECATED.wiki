@@ -21,4 +21,5 @@ alexa:
 
 And that's all!
 
-To run, start **debug.bat**, CAUTION: **start.bat** is not working!!!
+To run, start **start.bat**
+If it's not working, please start **debug.bat** and copy/paste the log in a new issue.
