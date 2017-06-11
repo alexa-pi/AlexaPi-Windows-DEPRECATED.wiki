@@ -20,3 +20,5 @@ alexa:
 5. Close the window when finished
 
 And that's all!
+
+To run, start **debug.bat**, CAUTION: **start.bat** is not working!!!
